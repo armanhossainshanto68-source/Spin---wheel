@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Spin Wheel 🎡</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+      background: #111;
+      color: white;
+    }
+
+    button {
+      padding: 12px 25px;
+      font-size: 18px;
+      margin-top: 20px;
+      cursor: pointer;
+      border-radius: 10px;
+      border: none;
+      background: orange;
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 22px;
+      color: yellow;
+    }
+  </style>
+</head>
+<body>
+
+<h2>🎡 Spin & Win 😎</h2>
+
+<button onclick="spin()">Spin Now</button>
+
+<p id="result"></p>
+
+<script>
+let options = [
+"1tk😊",
+"Ja Pokir😎",
+"2tk😊",
+"Tor Dulabhai lagi?🤔",
+"Tor kopal kharap😜",
+"3tk🤨",
+"Tui ekta luvi🙄",
+"5tk, apni pass smiling 🤣"
+];
+
+function spin() {
+  let random = Math.floor(Math.random() * options.length);
+  document.getElementById("result").innerText = "👉 Result: " + options[random];
+}
+</script>
+
+</body>
+</html>
